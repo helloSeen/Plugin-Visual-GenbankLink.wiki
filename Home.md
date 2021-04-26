@@ -7,6 +7,17 @@ Example image of the plugin:
 <img src="https://github.com/helloSeen/Plugin-Visual-GenbankLink/blob/master/gbpluginimg.jpg" width="50%" height="auto" />
 
 # Installation & Use
+* [Recommended AWS Instances](./AWS-Recommendations)
+* [Installation with Docker](./Installation-With-Docker)
+* [Standalone Installation (with Python)](./Standalone-Installation)
 # For Developers
+* [Architecture Overview](./Architecture-Overview)
+* [The Plugin Server](./The-Plugin-Server)
+* [The Communication Server](./The-Communication-Server)
+* [The Database Server](./The-Database-Server)
 # Authors
+* [Anirudh Watturkar](mailto:anirudhw@bu.edu) (BU '21)
+* [Sean Nemtzow](mailto:snemtzow@bu.edu) (BU '21)
+* [Liam Murray](mailto:murraylf@bu.edu) (BU '22)
+* [Rahul Varki](mailto:rvarki@bu.edu) (BU '21)
 
