@@ -11,7 +11,7 @@ Example image of the plugin:
 * [Installation with Docker (WIP)](./Installation-With-Docker)
 * [Standalone Installation (with Python) (WIP)](./Standalone-Installation)
 # For Developers
-* [Architecture Overview (WIP)](./Architecture-Overview)
+* [Architecture Overview](./Architecture-Overview)
 * [The Plugin Server (WIP)](./The-Plugin-Server)
 * [The Communication Server (WIP)](./The-Communication-Server)
 * [The Database Server (WIP)](./The-Database-Server)
