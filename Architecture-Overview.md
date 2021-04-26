@@ -1,4 +1,4 @@
-The Plugin has three main back-end components and one main front-end component. The back-end retrieves the FASTA file for the current Component the user is viewing, performs a BLAST search, and readies the returned results for the front-end. The front-end component is an HTML page with in-built Javascript functions to check for ready results from the back-end and visualize the results once retrieved.
+The Plugin has three main back-end components and one main front-end component. The back-end components are the Plugin Server, the Communication Server, and the Database Server(s). These servers are interconnected to retrieve the FASTA file for the current Component the user is viewing, perform a BLAST search, and ready the returned results for the front-end. The front-end component is an HTML page with in-built Javascript functions to check for ready results from the back-end and visualize the results once retrieved.
 
 ## Architecture Diagram
 ![Architecture Diagram](https://github.com/helloSeen/Plugin-Visual-GenbankLink/blob/master/wiki/diagram.jpg)
@@ -22,3 +22,8 @@ Using the above diagram as reference, an example of the information flow is prov
 8. The front-end (which was checking for available data since step 4a) now receives this data from the Communication Server, stops requesting for information, and loads the data into Plugin's page.
 
 NOTE: Steps 4a and 4b happen in parallel, as they are handled by different servers
+
+## Detailed Back-end Information
+* [The Plugin Server](./The-Plugin-Server)
+* [The Communication Server](./The-Communication-Server)
+* [The Database Server(s)](./The-Database-Server)
