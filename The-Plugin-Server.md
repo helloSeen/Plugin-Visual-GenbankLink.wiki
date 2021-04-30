@@ -12,7 +12,7 @@ This is used to actually perform the plugin's functions if the user is viewing t
 3. The plugin then writes into the HTML file the ID and IP address of the Communication Server, then loads the HTML file.
 
 ### Configuration
-The only configuration required for this server is to set the IP Address of the Communication Server. If a static IP address is used for the Communication Server, this need only be done once. This can be done by editing the variable `commNode_url` or by placing the IP Address in the CommNodeIP.txt file (WIP).
+The only configuration required for this server is to set the IP Address of the Communication Server. If a static IP address is used for the Communication Server, this need only be done once. This can be done by entering the IP Address in the CommNodeIP.txt file.
 
 ### See also
 * [Architecture Overview](./Architecture-Overview)
