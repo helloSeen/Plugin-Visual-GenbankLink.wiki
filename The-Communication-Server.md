@@ -11,3 +11,20 @@ This class keeps track of all active queries made to the Communication Server fo
    This is a queue (implemented via a list) containing any requests that exceed the maximum number of requests that can be serviced at once. Each entry in the queue is stored as a dict with the process's ID and the FASTA file to be processed. Once space is freed in the process list, requests from the queue will automatically be processed.
 
 3. `query_process_results`
+
+   This is a list of lists of the same size as the `query_process_list`. Each entry in the `query_process_list` has its results from the database servers stored in `query_process_results` at the same index as its id in the `query_process_list`.
+
+It has many methods used to manipulate its entries that represent the process of adding new processes to the queue, storing the results, checking the status of a given process, etc. Please see the source code for all of the methods.
+
+### API Endpoints
+#### `http://<base_url>/status`
+This is used to determine if the server is up and can be communicated with.
+
+#### `http://<base_url>/plugin_request`
+This is called by the Plugin Server with a POST request sending the raw FASTA file. This FASTA file is then passed on to each of the database servers via a POST request to each db server.
+
+#### `http://<base_url>/node_data/<qid>`
+This is called by a Database Server when it is finished processing data. <qid> is the qid of the data being received.
+
+#### `http://<base_url>/plugin_poll/<qid>`
+This is called by the HTML/Javascript page, and is used to check if the results are ready to be read. If they are ready to be read, the results are sent over as a response to this request, and that entry is removed from the QueryTracker instance.
