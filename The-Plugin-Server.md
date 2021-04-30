@@ -16,5 +16,5 @@ The only configuration required for this server is to set the IP Address of the 
 
 ### See also
 * [Architecture Overview](./Architecture-Overview)
-* [The Communication Server (WIP)](./The-Communication-Server)
+* [The Communication Server](./The-Communication-Server)
 * [The Database Server (WIP)](./The-Database-Server)
