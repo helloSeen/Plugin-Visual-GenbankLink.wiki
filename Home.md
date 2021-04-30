@@ -4,7 +4,7 @@ This project is a [SynBioHub Plugin](https://wiki.synbiohub.org/plugins/) used t
 
 Example image of the plugin:
 
-<img src="https://github.com/helloSeen/Plugin-Visual-GenbankLink/blob/master/gbpluginimg.jpg" width="50%" height="auto" />
+<img src="https://raw.githubusercontent.com/helloSeen/Plugin-Visual-GenbankLink/master/wiki/gbpluginimg.jpg" width="50%" height="auto" />
 
 # Installation & Use
 * [Recommended AWS Instances (WIP)](./AWS-Recommendations)
