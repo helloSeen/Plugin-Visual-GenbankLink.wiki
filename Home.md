@@ -12,8 +12,8 @@ Example image of the plugin:
 * [Standalone Installation (with Python) (WIP)](./Standalone-Installation)
 # For Developers
 * [Architecture Overview](./Architecture-Overview)
-* [The Plugin Server (WIP)](./The-Plugin-Server)
-* [The Communication Server (WIP)](./The-Communication-Server)
+* [The Plugin Server](./The-Plugin-Server)
+* [The Communication Server](./The-Communication-Server)
 * [The Database Server (WIP)](./The-Database-Server)
 # Authors
 * [Anirudh Watturkar](mailto:anirudhw@bu.edu) (BU '21)
