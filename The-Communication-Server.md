@@ -28,3 +28,18 @@ This is called by a Database Server when it is finished processing data. <qid> i
 
 #### `http://<base_url>/plugin_poll/<qid>`
 This is called by the HTML/Javascript page, and is used to check if the results are ready to be read. If they are ready to be read, the results are sent over as a response to this request, and that entry is removed from the QueryTracker instance.
+
+### Configuration
+There are two files used for configuration:
+
+1. DBIPs.txt
+
+   * This file stores each of the IP addresses of the database nodes. They should be separated by a newline (LF or CRLF is fine).
+2. Entrez_User_Info.json
+
+   * This file stores the user's email and Entrez API key. If you do not have/do not wish to provide these, they are technically optional, but highly recommended. To add them, simply add your email and API key as strings in their corresponding locations in the JSON file. For more information about Entrez API Keys, see [this link](https://ncbiinsights.ncbi.nlm.nih.gov/2017/11/02/new-api-keys-for-the-e-utilities/).
+
+### See also
+* [Architecture Overview](./Architecture-Overview)
+* [The Plugin Server (WIP)](./The-Plugin-Server)
+* [The Database Server (WIP)](./The-Database-Server)
