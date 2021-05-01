@@ -12,14 +12,14 @@ NOTE 1: These instructions assume a Windows environement for the local computer 
 
     `curl http://169.254.169.254/latest/meta-data/public-ipv4`
 
-2. Enter `Final_Project_SynBioHubDBLinkPlugins/Code/GenBank_Plugin/` and run 
+2. On your AWS instance, run 
    
    `git clone https://github.com/watturkara/EC552_Project_DBLink_Plugin.git`
-
-3. Enter `Final_Project_SynBioHubDBLinkPlugins/Code/GenBank_Plugin/` and run
+    
+3. Enter the repo and run
     
     `pip3 install -r requirements.txt`
- 
+
 4. Enter `DatabaseServer/`
 
 5. Run the following to get and extract the database (replace $1 with whatever partition of the database you wish to install):
@@ -51,11 +51,11 @@ NOTE 1: These instructions assume a Windows environement for the local computer 
 
     `curl http://169.254.169.254/latest/meta-data/public-ipv4`
 
-2. On your AWS instances, run 
+2. On your AWS instance, run 
    
    `git clone https://github.com/watturkara/EC552_Project_DBLink_Plugin.git`
 
-3. Enter `Final_Project_SynBioHubDBLinkPlugins/Code/GenBank_Plugin/` and run
+3. Enter the repo and run
     
     `pip3 install -r requirements.txt`
 
@@ -71,7 +71,7 @@ NOTE 1: These instructions assume a Windows environement for the local computer 
    
    `git clone https://github.com/watturkara/EC552_Project_DBLink_Plugin.git`
 
-2. `Final_Project_SynBioHubDBLinkPlugins/Code/GenBank_Plugin/` and run 
+2. Enter the repo and run 
  
    `pip3 install -r requirements.txt`
 
@@ -93,19 +93,19 @@ NOTE 1: These instructions assume a Windows environement for the local computer 
 
 #### Plugin Server
 
-1. In the `GenBank_Plugin/PluginServer/` folder in the repo, run
+1. In the `PluginServer/` folder in the repo, run
    
    `python3 plugin_server.py`
 
 #### Communication Server
 
-1. In the `GenBank_Plugin/CommunicationServer/` folder in the repo, run
+1. In the `CommunicationServer/` folder in the repo, run
    
    `python3 comm_server.py`
 
 #### Database Server (Do for each)
 
-1. In the `GenBank_Plugin/DatabaseServer/` folder in the repo, run
+1. In the `DatabaseServer/` folder in the repo, run
    
    `python3 db_server.py`
 
