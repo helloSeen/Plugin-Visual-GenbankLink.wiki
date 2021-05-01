@@ -42,4 +42,4 @@ There are two files used for configuration:
 ### See also
 * [Architecture Overview](./Architecture-Overview)
 * [The Plugin Server](./The-Plugin-Server)
-* [The Database Server (WIP)](./The-Database-Server)
+* [The Database Server)](./The-Database-Server)
