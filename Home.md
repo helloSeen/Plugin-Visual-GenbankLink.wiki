@@ -9,7 +9,7 @@ Example image of the plugin:
 # Installation & Use
 * [Recommended AWS Instances (WIP)](./AWS-Recommendations)
 * [Installation with Docker (WIP)](./Installation-With-Docker)
-* [Standalone Installation (with Python) (WIP)](./Standalone-Installation)
+* [Standalone Installation (with Python)](./Standalone-Installation)
 # For Developers
 * [Architecture Overview](./Architecture-Overview)
 * [The Plugin Server](./The-Plugin-Server)
