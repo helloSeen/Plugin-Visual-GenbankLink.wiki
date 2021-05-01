@@ -1,1 +1,7 @@
-AWS pricing vs computational power
+## Testing
+
+For testing, we recommend using 2-3 t2.micro instances (one to run the Communication Server and 1-2 to run the Database Server). These are free-tier eligible so they can be used at little to no expense of the user. However, by default, they only come with 1 GB RAM and 20 GB storage, which is not enough to hold more than 1-2 database partitions, so this is impractical for full-scale testing.
+
+## Deployment
+
+According to the [BLAST+ docs](https://github.com/ncbi/blast_plus_docs#section-3---using-the-blast-docker-image-at-production-scale), it is recommended to get an instance that has enough RAM to store the entire database. In this case, this means having enough RAM to hold the partition(s) of the whole NT database that will be hosted. Other important factors are how much storage is on the instance, as this limits how much of the database can be held, the type of storage (SSD vs HDD), and whether or not static IPs are used. Static IPs allow the IP addresses for each of the servers to be the same, eliminating the need to re-enter each machine's IP when taking down the servers or as may occur randomly. Each of these factors incur a cost that must be considered based on your budget. This can also be run on local machines, though it may be slower and would require significant amounts of dedicated storage.
