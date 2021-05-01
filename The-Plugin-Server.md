@@ -1,4 +1,4 @@
-The Plugin Server is the server that serves as the gateway between the front-end and the back-end. The code for it can be found in [app.py](https://github.com/helloSeen/Plugin-Visual-GenbankLink/blob/master/app.py) in the root directory of the repo. It follows the configuration for a Visual Plugin from the [SynBioHub Plugin Wiki](https://wiki.synbiohub.org/plugins/#32-basic-structure), and as such has 3 main API Endpoints which the SynBioHub page uses, as explained below:
+The Plugin Server is the server that serves as the gateway between the front-end and the back-end. The code for it can be found in [plugin_server.py](https://github.com/helloSeen/Plugin-Visual-GenbankLink/blob/master/PluginServer/plugin_server.py) in the `PluginServer/`directory of the repo. It follows the configuration for a Visual Plugin from the [SynBioHub Plugin Wiki](https://wiki.synbiohub.org/plugins/#32-basic-structure), and as such has 3 main API Endpoints which the SynBioHub page uses, as explained below:
 
 ### API Endpoints
 #### `http://<base_url>/status`
@@ -17,4 +17,4 @@ The only configuration required for this server is to set the IP Address of the 
 ### See also
 * [Architecture Overview](./Architecture-Overview)
 * [The Communication Server](./The-Communication-Server)
-* [The Database Server (WIP)](./The-Database-Server)
+* [The Database Server](./The-Database-Server)
