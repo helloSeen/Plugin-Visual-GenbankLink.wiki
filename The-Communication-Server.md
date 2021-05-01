@@ -1,4 +1,4 @@
-The Communication Server is the server that serves as the gateway between the Plugin Server and the Database Servers. The code for it can be found in [app.py](https://github.com/helloSeen/Plugin-Visual-GenbankLink/blob/master/CommNode/app.py) in the `CommNode/` directory. This server consists of a class to keep track of active plugin queries, functions to get GenBank data from GenBank page Accession IDs, and API Endpoints for data transfer. Each of these are described in detail below.
+The Communication Server is the server that serves as the gateway between the Plugin Server and the Database Servers. The code for it can be found in [comm_server.py](https://github.com/helloSeen/Plugin-Visual-GenbankLink/tree/master/CommunicationServer) in the `CommunicationServer/` directory. This server consists of a class to keep track of active plugin queries, functions to get GenBank data from GenBank page Accession IDs, and API Endpoints for data transfer. Each of these are described in detail below.
 
 ### The `QueryTracker` class
 This class keeps track of all active queries made to the Communication Server for FASTA files. It consists of 3 main objects:
