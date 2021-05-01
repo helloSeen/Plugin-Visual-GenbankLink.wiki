@@ -14,7 +14,7 @@ NOTE 1: These instructions assume a Windows environement for the local computer 
 
 2. On your AWS instance, run 
    
-   `git clone https://github.com/watturkara/EC552_Project_DBLink_Plugin.git`
+   `git clone https://github.com/helloSeen/Plugin-Visual-GenbankLink.git`
     
 3. Enter the repo and run
     
@@ -53,7 +53,7 @@ NOTE 1: These instructions assume a Windows environement for the local computer 
 
 2. On your AWS instance, run 
    
-   `git clone https://github.com/watturkara/EC552_Project_DBLink_Plugin.git`
+   `git clone https://github.com/helloSeen/Plugin-Visual-GenbankLink.git`
 
 3. Enter the repo and run
     
@@ -69,7 +69,7 @@ NOTE 1: These instructions assume a Windows environement for the local computer 
 #### Plugin server (Local computer)
 1. Run 
    
-   `git clone https://github.com/watturkara/EC552_Project_DBLink_Plugin.git`
+   `git clone https://github.com/helloSeen/Plugin-Visual-GenbankLink.git`
 
 2. Enter the repo and run 
  
